@@ -1,0 +1,24 @@
+@use "variables";
+
+.cta {
+    background-color: variables.$light;
+    padding: 60px 0px;
+    margin-top: 50px;
+    text-align: center;
+
+    @media (max-width: variables.$breakpoint-md) {
+        margin-top: 40px;
+    }
+
+    h2 {
+        margin-bottom: 32px;
+    }
+
+    .buttom__primary-xl {
+        display: flex;
+        align-items: center;
+        margin: 0 auto;
+        gap: 8px;
+    }
+}
+

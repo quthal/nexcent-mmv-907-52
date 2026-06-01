@@ -1,0 +1,58 @@
+@use "variables";
+
+.achivments {
+    padding: 60px 0;
+    margin: 50px 0;
+    background-color: variables.$light;
+
+    @media (max-width: variables.$breakpoint-md) {
+        margin: 40px 0;
+    }
+}
+.achivments__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    @media (max-width: variables.$breakpoint-xl) {
+        gap: 20px;
+    }
+    @media (max-width: variables.$breakpoint-lg) {
+        flex-direction: column;
+        gap: 40px;
+    }
+    @media (max-width: variables.$breakpoint-sm) {
+        align-items: normal;
+    }
+}
+.achivments__content-header {
+    p {
+        color: variables.$dark;
+    }
+
+    @media (max-width: variables.$breakpoint-lg) {
+        text-align: center;
+    }
+    @media (max-width: variables.$breakpoint-sm) {
+        text-align: left;
+    }
+}
+.achivments__content-group {
+    display: grid;
+    grid-template-columns: repeat(2, 270px);
+    column-gap: 24px;
+    row-gap: 40px;
+
+    @media (max-width: variables.$breakpoint-lg) {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 60px;
+    }
+    @media (max-width: variables.$breakpoint-lg) {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+    }
+}
+.achivments__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

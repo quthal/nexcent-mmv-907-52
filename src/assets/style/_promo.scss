@@ -1,0 +1,46 @@
+@use "variables";
+
+.promo {
+    background: variables.$light;
+    padding: 180px 0 96px;
+
+    @media (max-width: variables.$breakpoint-md) {
+        padding: 121px 0 60px;
+    }
+} 
+
+.promo__content {
+    display: flex;
+    align-items: center;
+    gap: 104px;
+
+    @media (max-width: variables.$breakpoint-lg) {
+        gap: 40px;
+
+        img {
+            width: 280px;
+        }
+    }
+
+    @media (max-width: variables.$breakpoint-md) {
+        flex-direction: column-reverse;
+    }
+
+    @media (max-width: variables.$breakpoint-sm) {
+        img {
+            width: 100%;
+        }
+    }
+}
+
+.promo__group {
+    p {
+        margin-bottom: 32px;
+    }
+
+    button {
+        @media (max-width: variables.$breakpoint-md) {
+            width: 100%;
+        }
+    }
+}

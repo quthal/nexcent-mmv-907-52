@@ -1,0 +1,46 @@
+@use "variables";
+
+.custommer {
+    padding: 50px 0px;
+    @media (max-width: variables.$breakpoint-md) {
+        padding: 40px 0;
+    }
+}
+
+.custommer__content {
+    display: flex;
+    gap: 24px;
+
+    img {
+        border-radius: 8px;
+        height: 100%;
+        @media (max-width: variables.$breakpoint-sm) {
+            height: auto;
+            width: 100%;
+        }
+    }
+
+    @media (max-width: variables.$breakpoint-lg) {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.custommer__text p {
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.custommer__text_info{
+    h4 {
+        color: variables.$primary;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    p {
+        font-weight: 400;
+        margin-bottom: 0;
+        color: #89939E;
+    }
+}
